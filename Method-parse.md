@@ -1,3 +1,5 @@
+**Type**: iterator Markdown.parse(string document)
+
 Used to parse a markdown document. The iterator returned provides the BlockType and information about the text that is in that block.
 
 ## Usage
