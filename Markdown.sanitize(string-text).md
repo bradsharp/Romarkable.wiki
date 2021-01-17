@@ -1,4 +1,4 @@
-## string Markdown.sanitize(string text)
+**Type**: string Markdown.sanitize(string text)
 
 ```lua
 local text = clean("<b>Text</b>")
